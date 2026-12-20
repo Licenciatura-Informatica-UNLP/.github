@@ -1,4 +1,4 @@
 # .github
 
 ## 2do
-- [AYED](AYED-UNLP)
+- [AYED](https://github.com/Licenciatura-Informatica-UNLP/AYED-UNLP)
